@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="ml">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Vishu Kaineetam - Children's Welfare Kerala</title>
+    <style>
+        body { font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif; text-align: center; padding: 20px; background-color: #fcf6e5; margin: 0; display: flex; align-items: center; justify-content: center; min-height: 100vh; }
+        .card { border: 2px solid #daa520; padding: 30px; border-radius: 20px; background: white; box-shadow: 0 4px 15px rgba(0,0,0,0.1); width: 90%; max-width: 450px; }
+        h1 { color: #2e7d32; margin-bottom: 5px; font-size: 28px; }
+        .org-name { font-size: 14px; color: #777; margin-bottom: 20px; text-transform: uppercase; letter-spacing: 1px; font-weight: bold; }
+        .malayalam-text { color: #444; font-size: 16px; margin-bottom: 25px; line-height: 1.6; padding: 15px; background-color: #fff8e1; border-radius: 10px; border-left: 4px solid #f4c20d; text-align: left; font-weight: 500; }
+        input { padding: 15px; width: 120px; font-size: 24px; margin: 10px 0 10px 0; border: 2px solid #ccc; border-radius: 8px; text-align: center; }
+        input:focus { border-color: #2e7d32; outline: none; }
+        .impact-msg { font-size: 16px; color: #d35400; min-height: 24px; margin-bottom: 20px; font-weight: bold; }
+        button { padding: 15px 30px; width: 100%; background-color: #2e7d32; color: white; border: none; border-radius: 10px; cursor: pointer; font-size: 18px; font-weight: bold; transition: transform 0.2s, background-color 0.2s; }
+        button:active { transform: scale(0.95); background-color: #1b5e20; }
+        .footer { margin-top: 15px; font-size: 12px; color: #888; }
+    </style>
+</head>
+<body>
+
+    <div class="card">
+        <h1>🌼 വിഷുക്കൈനീട്ടം 🌼</h1>
+        <div class="org-name">Children's Welfare Kerala</div>
+        
+        <div class="malayalam-text">
+            ഈ വിഷുവിന്, സ്വന്തമെന്ന് പറയാൻ ആരുമില്ലാത്ത നമ്മുടെ കുരുന്നുകൾക്ക് സ്നേഹത്തോടെ ഒരു വിഷുക്കൈനീട്ടം നൽകാം. നിങ്ങളുടെ ഈ ചെറിയ സമ്മാനം അവരുടെ ജീവിതത്തിൽ വലിയ സന്തോഷം കൊണ്ടുവരും.
+        </div>
+
+        <p style="color: #555; font-size: 14px; margin-bottom: 5px;">നൽകാൻ ആഗ്രഹിക്കുന്ന തുക (₹1 - ₹100)</p>
+        
+        <input type="number" id="kaineetamAmount" min="1" max="100" value="10" oninput="updateImpactMessage()">
+        
+        <div class="impact-msg" id="impactMessage">ഇതുകൊണ്ട് അവർക്ക് കുറച്ചു നല്ല മിഠായികൾ (muttayi) വാങ്ങാം! 🍬</div>
+
+        <br>
+        <button onclick="processPayment()">കൈനീട്ടം നൽകുക (Send)</button>
+
+        <div class="footer">Secure UPI Payment • 100% goes to the children</div>
+    </div>
+
+    <script>
+        function updateImpactMessage() {
+            const amount = document.getElementById('kaineetamAmount').value;
+            const msgBox = document.getElementById('impactMessage');
+
+            if (amount === "" || amount < 1) {
+                msgBox.innerText = "";
+            } else if (amount < 5) {
+                msgBox.innerText = "ഇതുകൊണ്ട് അവർക്ക് കുറച്ചു നല്ല മിഠായികൾ (muttayi) വാങ്ങാം! 🍬";
+            } else if (amount < 15) {
+                msgBox.innerText = "ഇതുകൊണ്ട് അവർക്ക് കുറച്ചു ബിസ്കറ്റോ ഒരു നല്ല പെന്നോ വാങ്ങാം! 🍪✏️";
+            } else if (amount < 50) {
+                msgBox.innerText = "കൊള്ളാം! ഇതുകൊണ്ട് അവർക്ക് ഒരു കളറിംഗ് ബുക്കും ക്രയോൺസും വാങ്ങാം! 🎨";
+            } else if (amount < 100) {
+                msgBox.innerText = "ഗംഭീരം! ഇതുകൊണ്ട് അവർക്ക് നല്ലൊരു കഥാപുസ്തകം വാങ്ങാം! 📖";
+            } else if (amount == 100) {
+                msgBox.innerText = "ഗംഭീരം! ഇതുകൊണ്ട് അവർക്കൊരു ചെറിയ വിഷുസദ്യയോ പഠനോപകരണങ്ങളോ വാങ്ങാം! 🍛🎒";
+            } else {
+                msgBox.innerText = "₹100 വരെ മാത്രം നൽകുക! 🙏";
+            }
+        }
+
+        function processPayment() {
+            const amount = document.getElementById('kaineetamAmount').value;
+            
+            if (amount < 1 || amount > 100) {
+                alert("Please enter an amount between ₹1 and ₹100.");
+                return;
+            }
+
+            const upiId = "Theadhithyankr-1@oksbi"; 
+            const receiverName = "Childrens Welfare Kerala";
+            const transactionNote = "Vishu Kaineetam for Children";
+
+            const upiUrl = `upi://pay?pa=${upiId}&pn=${encodeURIComponent(receiverName)}&am=${amount}&cu=INR&tn=${encodeURIComponent(transactionNote)}`;
+
+            window.location.href = upiUrl;
+        }
+    </script>
+
+</body>
+</html>
