@@ -1,20 +1,26 @@
-# Vishu Kaineetam
+# Vishu Kaineetam Card
 
-## Overview
-Vishu is a simple Malayalam Vishu Kaineetam web card for Children''s Welfare Kerala. It presents a centered responsive HTML card with Malayalam copy, input styling, and festive visual treatment.
+Malayalam Vishu Kaineetam web card for Children's Welfare Kerala with a responsive HTML interface.
 
-## Features
-- Single-page Vishu Kaineetam card.
-- Malayalam-language page content.
-- Responsive centered layout.
-- Inline styling for a lightweight static page.
+## Key Features
+- Malayalam Vishu Kaineetam web card for Children's Welfare Kerala with a responsive HTML interface
 
 ## Tech Stack
-- HTML
-- CSS
+- HTML/CSS
 
-## Development
-Open `index.html` in a browser or serve the directory with a local static server.
+## Project Structure
+- Key files: index.html.
 
-## Status
-Small static web page for a seasonal greeting or event interaction.
+## Setup and Run
+```bash
+git clone https://github.com/theadhithyankr/vishu-kaineetam-card.git
+cd vishu-kaineetam-card
+# Open the source files in your preferred editor and run with the matching local toolchain.
+```
+
+## What This Project Demonstrates
+- Turning a focused product idea into a documented, reviewable repository.
+- Presenting project scope, setup, and technical choices clearly for reviewers and recruiters.
+
+## Repository
+- GitHub: https://github.com/theadhithyankr/vishu-kaineetam-card
