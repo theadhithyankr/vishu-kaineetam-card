@@ -1,4 +1,4 @@
-# Vishu
+# Vishu Kaineetam
 
 ## Overview
 Vishu is a simple Malayalam Vishu Kaineetam web card for Children''s Welfare Kerala. It presents a centered responsive HTML card with Malayalam copy, input styling, and festive visual treatment.
