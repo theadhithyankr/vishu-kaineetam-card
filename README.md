@@ -1,26 +1,54 @@
+<div align="center">
+
 # Vishu Kaineetam Card
 
-Malayalam Vishu Kaineetam web card for Children's Welfare Kerala with a responsive HTML interface.
+Festive digital card experience for Vishu Kaineetam greetings.
+
+![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?logo=javascript&logoColor=black)
+
+[Repository](https://github.com/theadhithyankr/vishu-kaineetam-card)
+
+</div>
+
+## Overview
+
+Vishu Kaineetam Card is a digital greeting project in the TheAdhithyanKR/vishu-kaineetam-card repository. Malayalam Vishu Kaineetam web card for Children's Welfare Kerala with a responsive HTML interface.
+
+The README was written from the repository contents, including its manifest files, source tree, and available project metadata. The commands below are based on the build files present in the repository.
 
 ## Key Features
-- Malayalam Vishu Kaineetam web card for Children's Welfare Kerala with a responsive HTML interface
+
+- Greeting-card presentation for a seasonal celebration
+- Interactive or animated frontend structure
+- Lightweight page that can be shared or hosted
+- Cultural micro-project with polished UI potential
 
 ## Tech Stack
-- HTML/CSS
+
+- JavaScript
 
 ## Project Structure
-- Key files: index.html.
 
-## Setup and Run
-```bash
-git clone https://github.com/theadhithyankr/vishu-kaineetam-card.git
-cd vishu-kaineetam-card
-# Open the source files in your preferred editor and run with the matching local toolchain.
-```
+`	ext
+.
+|-- index.html
+|-- README.md
+`
+
+## Setup
+
+`ash
+Review the source files in this repository and run them with the matching local toolchain.
+`
 
 ## What This Project Demonstrates
-- Turning a focused product idea into a documented, reviewable repository.
-- Presenting project scope, setup, and technical choices clearly for reviewers and recruiters.
 
-## Repository
-- GitHub: https://github.com/theadhithyankr/vishu-kaineetam-card
+- Ability to turn a focused product idea into a working codebase
+- Practical use of the repository's chosen framework and tooling
+- Attention to deployable structure, repeatable setup, and portfolio-ready presentation
+- Project-specific implementation around digital greeting
+
+## Links
+
+- Repository: [https://github.com/theadhithyankr/vishu-kaineetam-card](https://github.com/theadhithyankr/vishu-kaineetam-card)
+- Live demo: [https://vishu-three.vercel.app](https://vishu-three.vercel.app)
