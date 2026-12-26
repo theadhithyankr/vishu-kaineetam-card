@@ -1,54 +1,13 @@
-<div align="center">
+# Vishu Kaineetam Greeting Card
 
-# Vishu Kaineetam Card
+Responsive Malayalam Vishu Kaineetam greeting card for Children’s Welfare Kerala, built in HTML and CSS.
 
-Festive digital card experience for Vishu Kaineetam greetings.
+[Open the project](https://vishu-three.vercel.app)
 
-![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?logo=javascript&logoColor=black)
+The responsive Malayalam card was created for Children’s Welfare Kerala. Its layout and content are contained in [index.html](index.html).
 
-[Repository](https://github.com/theadhithyankr/vishu-kaineetam-card)
+## Run locally
 
-</div>
+Open `index.html` directly in a browser, or use a local server.
 
-## Overview
-
-Vishu Kaineetam Card is a digital greeting project in the TheAdhithyanKR/vishu-kaineetam-card repository. Malayalam Vishu Kaineetam web card for Children's Welfare Kerala with a responsive HTML interface.
-
-The README was written from the repository contents, including its manifest files, source tree, and available project metadata. The commands below are based on the build files present in the repository.
-
-## Key Features
-
-- Greeting-card presentation for a seasonal celebration
-- Interactive or animated frontend structure
-- Lightweight page that can be shared or hosted
-- Cultural micro-project with polished UI potential
-
-## Tech Stack
-
-- JavaScript
-
-## Project Structure
-
-```text
-.
-|-- index.html
-|-- README.md
-```
-
-## Setup
-
-```bash
-Review the source files in this repository and run them with the matching local toolchain.
-```
-
-## What This Project Demonstrates
-
-- Ability to turn a focused product idea into a working codebase
-- Practical use of the repository's chosen framework and tooling
-- Attention to deployable structure, repeatable setup, and portfolio-ready presentation
-- Project-specific implementation around digital greeting
-
-## Links
-
-- Repository: [https://github.com/theadhithyankr/vishu-kaineetam-card](https://github.com/theadhithyankr/vishu-kaineetam-card)
-- Live demo: [https://vishu-three.vercel.app](https://vishu-three.vercel.app)
+From the repository root, run `python -m http.server 8000` and open [index.html](http://localhost:8000/index.html) in a browser.
